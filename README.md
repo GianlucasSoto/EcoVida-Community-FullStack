@@ -3,6 +3,9 @@
 ## Aplicación publicada
 https://ecovida-community-fullstack-production.up.railway.app
 
+## Repositorio
+https://github.com/GianlucasSoto/EcoVida-Community-FullStack
+
 Sitio educativo de conciencia ambiental con frontend adaptable, API REST en Node.js/Express y persistencia real en MySQL 8.4.
 
 No había una rúbrica o documento de requisitos dentro del proyecto original. Por eso se aplicaron requisitos razonables de un proyecto full-stack académico: autenticación, roles, CRUD, validación, persistencia, seguridad básica, pruebas y documentación.
