@@ -1,0 +1,22 @@
+EcoVida Full-stack — verificación local
+Fecha: 27 de octubre de 2026
+
+$ npm run check
+✓ Proyecto válido
+✓ 7 páginas HTML
+✓ 17 archivos JavaScript revisados
+✓ Enlaces y recursos locales resueltos
+
+$ npm test
+✓ Salud de API y conexión MySQL
+✓ Registro, duplicado, credenciales y sesión
+✓ Recursos públicos, búsqueda y detalle
+✓ Mensaje de contacto validado y persistido
+✓ Progreso del reto guardado por usuario
+✓ Favoritos: agregar, listar y eliminar
+✓ Autorización y CRUD de administrador
+✓ Gestión de mensajes y auditoría
+✓ Logout e invalidación de cookie
+
+Resultado: 10 pruebas aprobadas · 0 fallos
+Base de prueba: ecovida_test · MySQL 8.4.13

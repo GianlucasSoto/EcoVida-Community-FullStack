@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Crea una cuenta o inicia sesión en EcoVida Community.">
+    <title>Acceso | EcoVida Community</title>
+    <link rel="icon" href="../assets/images/logo.webp" type="image/webp">
+    <link rel="stylesheet" href="../assets/styles.css">
+    <script src="../assets/app.js" defer></script>
+    <script src="../assets/account.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#contenido">Saltar al contenido</a>
+    <header class="site-header">
+      <div class="container nav-shell">
+        <a class="brand" href="../index.html" aria-label="EcoVida Community, inicio"><img src="../assets/images/logo.webp" alt="" width="48" height="48"><span class="brand-copy"><strong>EcoVida</strong><small>Community</small></span></a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-menu" data-menu-toggle><span class="menu-icon" aria-hidden="true"></span><span class="sr-only">Abrir o cerrar menú</span></button>
+        <nav class="nav-menu" id="nav-menu" aria-label="Navegación principal" data-nav-menu><a href="../index.html">Inicio</a><a href="habitos-sostenibles.html">Hábitos</a><a href="huertos-urbanos.html">Huertos</a><a href="sobre-nosotros.html">Nosotros</a><a href="contacto.html">Contacto</a><a class="nav-account" href="acceso.html" aria-current="page" data-account-link>Acceder</a></nav>
+        <form class="site-search" action="../index.html" method="get" role="search" data-site-search><label class="sr-only" for="buscar-acceso">Buscar recursos</label><input id="buscar-acceso" name="q" type="search" placeholder="Buscar recursos…" autocomplete="off"><button type="submit" aria-label="Buscar">⌕</button></form>
+      </div>
+    </header>
+
+    <main id="contenido" class="container auth-layout" data-auth-page>
+      <section class="auth-intro">
+        <span class="eyebrow">Tu espacio EcoVida</span>
+        <h1>Guarda tu progreso y tus ideas favoritas.</h1>
+        <p class="lead">Con una cuenta puedes continuar el reto desde cualquier sesión, guardar recursos y acceder a un panel personal.</p>
+        <ul class="feature-list auth-benefits">
+          <li>Contraseña protegida con hash seguro.</li>
+          <li>Sesión guardada en una cookie HttpOnly.</li>
+          <li>Tu progreso se almacena en MySQL.</li>
+        </ul>
+      </section>
+
+      <section class="auth-card" aria-label="Acceso a EcoVida">
+        <p class="form-status" data-existing-session hidden></p>
+        <div class="auth-tabs" role="tablist" aria-label="Elige una opción">
+          <button id="auth-tab-login" type="button" role="tab" aria-controls="auth-panel-login" data-auth-tab="login">Iniciar sesión</button>
+          <button id="auth-tab-register" type="button" role="tab" aria-controls="auth-panel-register" data-auth-tab="register">Crear cuenta</button>
+        </div>
+
+        <div id="auth-panel-login" role="tabpanel" aria-labelledby="auth-tab-login" data-auth-panel="login">
+          <h2>Bienvenido de nuevo</h2>
+          <p>Ingresa con el correo de tu cuenta.</p>
+          <form class="auth-form" data-login-form>
+            <div class="field"><label for="login-email">Correo electrónico</label><input id="login-email" name="email" type="email" autocomplete="email" required></div>
+            <div class="field"><label for="login-password">Contraseña</label><input id="login-password" name="password" type="password" autocomplete="current-password" maxlength="128" required></div>
+            <button class="button button--primary" type="submit">Iniciar sesión</button>
+            <p class="form-status" role="status" aria-live="polite" data-auth-status hidden></p>
+          </form>
+        </div>
+
+        <div id="auth-panel-register" role="tabpanel" aria-labelledby="auth-tab-register" data-auth-panel="register" hidden>
+          <h2>Crea tu cuenta</h2>
+          <p>Solo necesitamos tres datos para empezar.</p>
+          <form class="auth-form" data-register-form>
+            <div class="field"><label for="register-name">Nombre</label><input id="register-name" name="name" type="text" autocomplete="name" minlength="2" maxlength="100" required></div>
+            <div class="field"><label for="register-email">Correo electrónico</label><input id="register-email" name="email" type="email" autocomplete="email" required></div>
+            <div class="field"><label for="register-password">Contraseña</label><input id="register-password" name="password" type="password" autocomplete="new-password" minlength="8" maxlength="128" required><small>Usa de 8 a 128 caracteres, con al menos una letra y un número.</small></div>
+            <button class="button button--primary" type="submit">Crear mi cuenta</button>
+            <p class="form-status" role="status" aria-live="polite" data-auth-status hidden></p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div class="footer-brand"><a class="brand" href="../index.html"><img src="../assets/images/logo.webp" alt="" width="48" height="48" loading="lazy"><span class="brand-copy"><strong>EcoVida</strong><small>Community</small></span></a><p>Educación ambiental práctica para construir hábitos más amables con nuestro entorno.</p></div>
+        <nav class="footer-column" aria-label="Explorar"><h2>Explorar</h2><ul class="footer-links"><li><a href="habitos-sostenibles.html">Hábitos sostenibles</a></li><li><a href="huertos-urbanos.html">Huertos urbanos</a></li><li><a href="habitos-sostenibles.html#reto-semanal">Reto de 7 días</a></li></ul></nav>
+        <nav class="footer-column" aria-label="Comunidad"><h2>Comunidad</h2><ul class="footer-links"><li><a href="sobre-nosotros.html">Sobre nosotros</a></li><li><a href="contacto.html">Contacto</a></li><li><a href="panel.html">Mi panel</a></li></ul></nav>
+      </div>
+      <div class="container footer-bottom"><p>© <span data-current-year>2026</span> EcoVida Community</p><p>Creado para inspirar acciones posibles.</p></div>
+    </footer>
+  </body>
+</html>
+

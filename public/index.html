@@ -1,0 +1,232 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="EcoVida reúne hábitos sostenibles, guías de huertos urbanos y retos sencillos para cuidar el planeta desde casa.">
+    <title>EcoVida Community | Acciones simples para un planeta más sano</title>
+    <link rel="icon" href="assets/images/logo.webp" type="image/webp">
+    <link rel="stylesheet" href="assets/styles.css">
+    <script src="assets/app.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+    <header class="site-header">
+      <div class="container nav-shell">
+        <a class="brand" href="index.html" aria-label="EcoVida Community, inicio">
+          <img src="assets/images/logo.webp" alt="" width="48" height="48">
+          <span class="brand-copy">
+            <strong>EcoVida</strong>
+            <small>Community</small>
+          </span>
+        </a>
+
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-menu" data-menu-toggle>
+          <span class="menu-icon" aria-hidden="true"></span>
+          <span class="sr-only">Abrir o cerrar menú</span>
+        </button>
+
+        <nav class="nav-menu" id="nav-menu" aria-label="Navegación principal" data-nav-menu>
+          <a href="index.html" aria-current="page">Inicio</a>
+          <a href="pages/habitos-sostenibles.html">Hábitos</a>
+          <a href="pages/huertos-urbanos.html">Huertos</a>
+          <a href="pages/sobre-nosotros.html">Nosotros</a>
+          <a href="pages/contacto.html">Contacto</a>
+          <a class="nav-account" href="pages/acceso.html" data-account-link>Acceder</a>
+        </nav>
+
+        <form class="site-search" action="index.html" method="get" role="search" data-site-search>
+          <label class="sr-only" for="buscar-inicio">Buscar recursos</label>
+          <input id="buscar-inicio" name="q" type="search" placeholder="Buscar recursos…" autocomplete="off">
+          <button type="submit" aria-label="Buscar">⌕</button>
+        </form>
+      </div>
+    </header>
+
+    <main id="contenido">
+      <section class="container hero">
+        <div class="hero-copy">
+          <span class="eyebrow">Bienestar para ti y el planeta</span>
+          <h1>Vivir sostenible puede sentirse <em>natural.</em></h1>
+          <p class="lead">Ideas claras y alcanzables para reducir residuos, ahorrar recursos y cultivar un espacio más verde, sin cambiar tu vida de un día para otro.</p>
+          <div class="button-row">
+            <a class="button button--primary" href="#explorar">Explorar recursos</a>
+            <a class="button button--secondary" href="pages/habitos-sostenibles.html#reto-semanal">Empezar un reto</a>
+          </div>
+          <ul class="trust-list" aria-label="Características del contenido">
+            <li>Pasos prácticos</li>
+            <li>Contenido en español</li>
+            <li>Progreso guardado en tu navegador</li>
+          </ul>
+        </div>
+
+        <div class="hero-visual">
+          <img src="assets/images/naturaleza.jpeg" alt="Cascada rodeada de vegetación abundante" width="1674" height="1024">
+          <div class="hero-note">
+            <strong>Una acción a la vez</strong>
+            <span>La constancia tiene más impacto que la perfección.</span>
+          </div>
+        </div>
+      </section>
+
+      <div class="container stats-strip" aria-label="Contenido disponible">
+        <div class="stat">
+          <strong>4</strong>
+          <span>áreas para comenzar</span>
+        </div>
+        <div class="stat">
+          <strong>7</strong>
+          <span>acciones en el reto semanal</span>
+        </div>
+        <div class="stat">
+          <strong>100%</strong>
+          <span>gratuito y fácil de explorar</span>
+        </div>
+      </div>
+
+      <section class="section section--soft" id="explorar">
+        <div class="container">
+          <div class="section-heading">
+            <div>
+              <span class="eyebrow">Explora a tu ritmo</span>
+              <h2>¿Por dónde quieres empezar?</h2>
+              <p>Encuentra una idea que encaje con tu rutina y conviértela en un hábito sencillo.</p>
+            </div>
+            <a class="text-link" href="pages/habitos-sostenibles.html">Ver todos los hábitos <span aria-hidden="true">→</span></a>
+          </div>
+
+          <p class="search-feedback" role="status" aria-live="polite" data-search-feedback hidden></p>
+
+          <div class="card-grid">
+            <article class="card" data-search-item data-keywords="agua ahorro ducha consumo recursos">
+              <span class="card-icon" aria-hidden="true">💧</span>
+              <span class="card-tag">Ahorro de recursos</span>
+              <h3>Cuida cada gota</h3>
+              <p>Pequeños cambios en la cocina y el baño pueden reducir el consumo de agua sin complicarte.</p>
+              <a class="text-link" href="pages/habitos-sostenibles.html#agua">Ver consejos <span aria-hidden="true">→</span></a>
+            </article>
+
+            <article class="card" data-search-item data-keywords="reciclaje residuos plastico reutilizar separar basura">
+              <span class="card-icon" aria-hidden="true">♻</span>
+              <span class="card-tag">Menos residuos</span>
+              <h3>Recicla con intención</h3>
+              <p>Aprende a separar, reutilizar y comprar mejor para generar menos desperdicios en casa.</p>
+              <a class="text-link" href="pages/habitos-sostenibles.html#reciclaje">Aprender cómo <span aria-hidden="true">→</span></a>
+            </article>
+
+            <article class="card" data-search-item data-keywords="huerto jardin plantas alimentos cultivar balcon terraza">
+              <span class="card-icon" aria-hidden="true">🌿</span>
+              <span class="card-tag">Cultivo urbano</span>
+              <h3>Crea tu primer huerto</h3>
+              <p>Una guía desde la elección del espacio hasta el cuidado de tus primeras plantas comestibles.</p>
+              <a class="text-link" href="pages/huertos-urbanos.html">Comenzar la guía <span aria-hidden="true">→</span></a>
+            </article>
+
+            <article class="card" data-search-item data-keywords="energia luz electricidad aparatos ahorro limpio">
+              <span class="card-icon" aria-hidden="true">☀</span>
+              <span class="card-tag">Energía consciente</span>
+              <h3>Consume menos energía</h3>
+              <p>Identifica consumos invisibles y aprovecha mejor la luz natural durante el día.</p>
+              <a class="text-link" href="pages/habitos-sostenibles.html#energia">Ver la lista <span aria-hidden="true">→</span></a>
+            </article>
+
+            <article class="card" data-search-item data-keywords="movilidad bicicleta caminar transporte emisiones auto">
+              <span class="card-icon" aria-hidden="true">↗</span>
+              <span class="card-tag">Movilidad</span>
+              <h3>Muévete de otra manera</h3>
+              <p>Alternativas realistas para trayectos cortos y consejos para compartir tus viajes.</p>
+              <a class="text-link" href="pages/habitos-sostenibles.html#movilidad">Explorar opciones <span aria-hidden="true">→</span></a>
+            </article>
+
+            <article class="card" data-search-item data-keywords="reto desafio semana acciones progreso habitos">
+              <span class="card-icon" aria-hidden="true">✓</span>
+              <span class="card-tag">Reto de 7 días</span>
+              <h3>Convierte ideas en acción</h3>
+              <p>Marca una acción cada día y observa tu avance sin registrarte ni compartir información.</p>
+              <a class="text-link" href="pages/habitos-sostenibles.html#reto-semanal">Aceptar el reto <span aria-hidden="true">→</span></a>
+            </article>
+          </div>
+
+          <div class="empty-state" data-search-empty hidden>
+            <h3>No encontramos ese tema</h3>
+            <p>Prueba con palabras como “agua”, “reciclaje”, “huerto” o “energía”.</p>
+            <a class="text-link" href="index.html#explorar">Mostrar todos los recursos</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="container section">
+        <div class="section-heading">
+          <div>
+            <span class="eyebrow">Un camino sencillo</span>
+            <h2>Del interés a la acción</h2>
+            <p>No necesitas hacerlo todo. Elige un cambio pequeño, pruébalo y ajústalo a tu realidad.</p>
+          </div>
+        </div>
+
+        <div class="steps">
+          <article class="step">
+            <h3>Observa</h3>
+            <p>Detecta un hábito cotidiano que consuma más recursos de los necesarios.</p>
+          </article>
+          <article class="step">
+            <h3>Elige</h3>
+            <p>Comienza con una alternativa concreta que puedas mantener esta semana.</p>
+          </article>
+          <article class="step">
+            <h3>Comparte</h3>
+            <p>Cuéntale a otra persona qué te funcionó y aprende también de su experiencia.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="container section--compact">
+        <div class="challenge-panel">
+          <div>
+            <span class="eyebrow">Reto de la semana</span>
+            <h2>Siete días, siete acciones conscientes.</h2>
+            <p>Usa la lista interactiva para llevar tu progreso. Se guarda únicamente en este navegador.</p>
+          </div>
+          <a class="button button--secondary" href="pages/habitos-sostenibles.html#reto-semanal">Iniciar ahora</a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div class="footer-brand">
+          <a class="brand" href="index.html">
+            <img src="assets/images/logo.webp" alt="" width="48" height="48" loading="lazy">
+            <span class="brand-copy"><strong>EcoVida</strong><small>Community</small></span>
+          </a>
+          <p>Educación ambiental práctica para construir hábitos más amables con nuestro entorno.</p>
+        </div>
+        
+        <nav class="footer-column" aria-label="Explorar">
+          <h2>Explorar</h2>
+          <ul class="footer-links">
+            <li><a href="pages/habitos-sostenibles.html">Hábitos sostenibles</a></li>
+            <li><a href="pages/huertos-urbanos.html">Huertos urbanos</a></li>
+            <li><a href="pages/habitos-sostenibles.html#reto-semanal">Reto de 7 días</a></li>
+          </ul>
+        </nav>
+
+        <nav class="footer-column" aria-label="Comunidad">
+          <h2>Comunidad</h2>
+          <ul class="footer-links">
+            <li><a href="pages/sobre-nosotros.html">Sobre nosotros</a></li>
+            <li><a href="pages/contacto.html">Contacto</a></li>
+            <li><a href="pages/contacto.html#colaborar">Colaborar</a></li>
+          </ul>
+        </nav>
+
+      </div>
+      <div class="container footer-bottom">
+        <p>© <span data-current-year>2026</span> EcoVida Community</p>
+        <p>Creado para inspirar acciones posibles.</p>
+      </div>
+    </footer>
+
+  </body>
+</html>

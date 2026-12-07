@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Contacta con EcoVida Community para preguntas, sugerencias o colaboraciones.">
+    <title>Contacto | EcoVida Community</title>
+    <link rel="icon" href="../assets/images/logo.webp" type="image/webp">
+    <link rel="stylesheet" href="../assets/styles.css">
+    <script src="../assets/app.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+    <header class="site-header">
+      <div class="container nav-shell">
+        <a class="brand" href="../index.html" aria-label="EcoVida Community, inicio"><img src="../assets/images/logo.webp" alt="" width="48" height="48"><span class="brand-copy"><strong>EcoVida</strong><small>Community</small></span></a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-menu" data-menu-toggle><span class="menu-icon" aria-hidden="true"></span><span class="sr-only">Abrir o cerrar menú</span></button>
+        <nav class="nav-menu" id="nav-menu" aria-label="Navegación principal" data-nav-menu><a href="../index.html">Inicio</a><a href="habitos-sostenibles.html">Hábitos</a><a href="huertos-urbanos.html">Huertos</a><a href="sobre-nosotros.html">Nosotros</a><a href="contacto.html" aria-current="page">Contacto</a><a class="nav-account" href="acceso.html" data-account-link>Acceder</a></nav>
+        <form class="site-search" action="../index.html" method="get" role="search" data-site-search><label class="sr-only" for="buscar-contacto">Buscar recursos</label><input id="buscar-contacto" name="q" type="search" placeholder="Buscar recursos…" autocomplete="off"><button type="submit" aria-label="Buscar">⌕</button></form>
+      </div>
+    </header>
+
+    <main id="contenido">
+      <section class="container page-hero">
+        <div>
+          <ol class="breadcrumbs" aria-label="Ruta de navegación"><li><a href="../index.html">Inicio</a></li><li aria-current="page">Contacto</li></ol>
+          <span class="eyebrow">Hablemos</span>
+          <h1>Tu mensaje también puede sembrar una idea.</h1>
+          <p class="lead">Envíanos una pregunta, sugerencia o propuesta de colaboración. Validamos los datos y guardamos tu mensaje de forma segura en MySQL.</p>
+        </div>
+        <aside class="quote-card"><blockquote>“Las soluciones locales comienzan con una buena conversación.”</blockquote><p>EcoVida Community</p></aside>
+      </section>
+
+      <section class="section section--soft" id="colaborar">
+        <div class="container contact-layout">
+          <div>
+            <span class="eyebrow">Ponte en contacto</span>
+            <h2>Cuéntanos cómo podemos ayudarte.</h2>
+            <p>Selecciona el motivo de tu mensaje para que la información quede clara y fácil de organizar.</p>
+            <div class="contact-details">
+              <div class="contact-detail"><strong>Correo</strong><a href="mailto:contacto@ecovida.org">contacto@ecovida.org</a></div>
+              <div class="contact-detail"><strong>Ubicación</strong><span>San Juan, Puerto Rico</span></div>
+              <div class="contact-detail"><strong>Horario de referencia</strong><span>Lunes a viernes · 9:00 a. m. – 5:00 p. m.</span></div>
+            </div>
+          </div>
+
+          <form class="contact-form" action="" method="post" novalidate data-contact-form>
+            <div class="form-row">
+              <div class="field">
+                <label for="nombre">Nombre</label>
+                <input id="nombre" name="nombre" type="text" autocomplete="name" required data-validate aria-describedby="nombre-error">
+                <span class="field-error" id="nombre-error"></span>
+              </div>
+              <div class="field">
+                <label for="email">Correo electrónico</label>
+                <input id="email" name="email" type="email" autocomplete="email" required data-validate aria-describedby="email-error">
+                <span class="field-error" id="email-error"></span>
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="motivo">Motivo del mensaje</label>
+              <select id="motivo" name="motivo" required data-validate aria-describedby="motivo-error">
+                <option value="">Selecciona una opción</option>
+                <option value="pregunta">Pregunta general</option>
+                <option value="sugerencia">Sugerencia de contenido</option>
+                <option value="colaboracion">Propuesta de colaboración</option>
+                <option value="proyecto">Proyecto comunitario</option>
+              </select>
+              <span class="field-error" id="motivo-error"></span>
+            </div>
+
+            <div class="field">
+              <label for="mensaje">Mensaje</label>
+              <textarea id="mensaje" name="mensaje" required minlength="10" data-validate aria-describedby="mensaje-error" placeholder="Escribe aquí los detalles…"></textarea>
+              <span class="field-error" id="mensaje-error"></span>
+            </div>
+
+            <label class="checkbox-field" for="consentimiento">
+              <input id="consentimiento" name="consentimiento" type="checkbox" required data-validate aria-describedby="consentimiento-error">
+              <span>Acepto que EcoVida use estos datos únicamente para responder a mi mensaje.</span>
+            </label>
+            <span class="field-error" id="consentimiento-error"></span>
+
+            <button class="button button--primary" type="submit">Revisar y enviar</button>
+            <p class="form-note">El mensaje se valida y se guarda de forma segura en la base de datos MySQL.</p>
+            <p class="form-status" role="status" aria-live="polite" data-form-status hidden></p>
+          </form>
+        </div>
+      </section>
+
+      <section class="container section">
+        <div class="section-heading"><div><span class="eyebrow">Antes de escribir</span><h2>Tal vez encuentres la respuesta aquí</h2></div></div>
+        <div class="card-grid">
+          <article class="card"><span class="card-icon" aria-hidden="true">✓</span><h3>Quiero empezar un hábito</h3><p>Consulta acciones para agua, energía, residuos, alimentación y movilidad.</p><a class="text-link" href="habitos-sostenibles.html">Ver hábitos <span aria-hidden="true">→</span></a></article>
+          <article class="card"><span class="card-icon" aria-hidden="true">🌿</span><h3>Quiero crear un huerto</h3><p>Revisa la guía de espacio, recipientes, sustrato, cultivos y riego.</p><a class="text-link" href="huertos-urbanos.html">Ver guía <span aria-hidden="true">→</span></a></article>
+          <article class="card"><span class="card-icon" aria-hidden="true">◎</span><h3>Quiero conocer EcoVida</h3><p>Descubre nuestra misión, visión, valores y forma de trabajar.</p><a class="text-link" href="sobre-nosotros.html">Sobre nosotros <span aria-hidden="true">→</span></a></article>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div class="footer-brand"><a class="brand" href="../index.html"><img src="../assets/images/logo.webp" alt="" width="48" height="48" loading="lazy"><span class="brand-copy"><strong>EcoVida</strong><small>Community</small></span></a><p>Educación ambiental práctica para construir hábitos más amables con nuestro entorno.</p></div>
+        <nav class="footer-column" aria-label="Explorar"><h2>Explorar</h2><ul class="footer-links"><li><a href="habitos-sostenibles.html">Hábitos sostenibles</a></li><li><a href="huertos-urbanos.html">Huertos urbanos</a></li><li><a href="habitos-sostenibles.html#reto-semanal">Reto de 7 días</a></li></ul></nav>
+        <nav class="footer-column" aria-label="Comunidad"><h2>Comunidad</h2><ul class="footer-links"><li><a href="sobre-nosotros.html">Sobre nosotros</a></li><li><a href="contacto.html">Contacto</a></li><li><a href="#colaborar">Colaborar</a></li></ul></nav>
+      </div>
+      <div class="container footer-bottom"><p>© <span data-current-year>2026</span> EcoVida Community</p><p>Creado para inspirar acciones posibles.</p></div>
+    </footer>
+  </body>
+</html>

@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Panel personal de progreso y recursos de EcoVida Community.">
+    <title>Mi panel | EcoVida Community</title>
+    <link rel="icon" href="../assets/images/logo.webp" type="image/webp">
+    <link rel="stylesheet" href="../assets/styles.css">
+    <script src="../assets/app.js" defer></script>
+    <script src="../assets/account.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#contenido">Saltar al contenido</a>
+    <header class="site-header">
+      <div class="container nav-shell">
+        <a class="brand" href="../index.html" aria-label="EcoVida Community, inicio"><img src="../assets/images/logo.webp" alt="" width="48" height="48"><span class="brand-copy"><strong>EcoVida</strong><small>Community</small></span></a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-menu" data-menu-toggle><span class="menu-icon" aria-hidden="true"></span><span class="sr-only">Abrir o cerrar menú</span></button>
+        <nav class="nav-menu" id="nav-menu" aria-label="Navegación principal" data-nav-menu><a href="../index.html">Inicio</a><a href="habitos-sostenibles.html">Hábitos</a><a href="huertos-urbanos.html">Huertos</a><a href="sobre-nosotros.html">Nosotros</a><a href="contacto.html">Contacto</a><a class="nav-account" href="panel.html" aria-current="page" data-account-link>Mi panel</a></nav>
+        <form class="site-search" action="../index.html" method="get" role="search" data-site-search><label class="sr-only" for="buscar-panel">Buscar recursos</label><input id="buscar-panel" name="q" type="search" placeholder="Buscar recursos…" autocomplete="off"><button type="submit" aria-label="Buscar">⌕</button></form>
+      </div>
+    </header>
+
+    <main id="contenido" class="container dashboard" data-dashboard>
+      <p class="dashboard-loading" data-dashboard-loading>Cargando tu panel…</p>
+      <section class="restricted-card" data-dashboard-restricted hidden>
+        <span class="eyebrow">Sesión requerida</span><h2>Inicia sesión para abrir tu panel.</h2><p class="lead">Tu progreso, favoritos y herramientas de administración están protegidos.</p><a class="button button--primary" href="acceso.html">Ir a acceso</a>
+      </section>
+      <p class="form-status dashboard-status" role="status" aria-live="polite" data-dashboard-status hidden></p>
+
+      <div data-dashboard-content hidden>
+        <section class="dashboard-hero">
+          <div><span class="eyebrow">Mi espacio</span><h1>Hola, <span data-user-name>miembro</span>.</h1><p class="lead">Continúa tu reto, guarda recursos y revisa tu progreso.</p></div>
+          <div class="profile-card"><span class="profile-role" data-user-role>Miembro</span><strong data-user-name>Nombre</strong><span data-user-email>correo@example.com</span><button class="button button--quiet" type="button" data-logout>Cerrar sesión</button></div>
+        </section>
+
+        <section class="dashboard-section">
+          <div class="section-heading"><div><span class="eyebrow">Reto actual</span><h2>Siete acciones conscientes</h2><p data-panel-progress-summary>0 acciones completadas</p></div></div>
+          <div class="tracker-progress"><span data-panel-progress-bar></span></div>
+          <div class="habit-checks dashboard-checks" data-panel-progress></div>
+        </section>
+
+        <section class="dashboard-section">
+          <div class="section-heading"><div><span class="eyebrow">Biblioteca</span><h2>Recursos guardables</h2><p>Marca tus favoritos para encontrarlos fácilmente en tu cuenta.</p></div></div>
+          <div class="library-grid" data-resource-library></div>
+        </section>
+
+        <section class="dashboard-section admin-panel" data-admin-panel hidden>
+          <div class="admin-heading"><div><span class="eyebrow">Administración</span><h2>Contenido y comunidad</h2><p>Estas herramientas solo aparecen para cuentas con rol de administrador.</p></div></div>
+          <div class="dashboard-stats" data-admin-stats></div>
+
+          <div class="admin-grid">
+            <section class="admin-card">
+              <h3>Crear o editar recurso</h3>
+              <form class="compact-form" data-resource-form>
+                <input type="hidden" name="id">
+                <div class="form-row"><div class="field"><label for="resource-title">Título</label><input id="resource-title" name="title" type="text" required></div><div class="field"><label for="resource-slug">Slug opcional</label><input id="resource-slug" name="slug" type="text"></div></div>
+                <div class="field"><label for="resource-summary">Resumen</label><input id="resource-summary" name="summary" type="text" minlength="10" required></div>
+                <div class="field"><label for="resource-body">Contenido</label><textarea id="resource-body" name="body" minlength="20" required></textarea></div>
+                <div class="form-row"><div class="field"><label for="resource-category">Categoría</label><input id="resource-category" name="category" type="text" required></div><div class="field"><label for="resource-status">Estado</label><select id="resource-status" name="status"><option value="draft">Borrador</option><option value="published">Publicado</option></select></div></div>
+                <div class="field"><label for="resource-keywords">Palabras clave</label><input id="resource-keywords" name="keywords" type="text"></div>
+                <div class="field"><label for="resource-image">Ruta de imagen opcional</label><input id="resource-image" name="imageUrl" type="text" placeholder="/assets/images/ejemplo.jpg"></div>
+                <div class="button-row"><button class="button button--primary" type="submit" data-resource-submit>Crear recurso</button><button class="button button--secondary" type="button" data-resource-cancel>Limpiar</button></div>
+                <p class="form-status" role="status" aria-live="polite" data-resource-status hidden></p>
+              </form>
+            </section>
+            <section class="admin-card"><h3>Recursos existentes</h3><div class="admin-list" data-admin-resources></div></section>
+          </div>
+
+          <section class="admin-card admin-messages"><h3>Mensajes recibidos</h3><div class="message-list" data-admin-messages></div></section>
+        </section>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-grid"><div class="footer-brand"><a class="brand" href="../index.html"><img src="../assets/images/logo.webp" alt="" width="48" height="48" loading="lazy"><span class="brand-copy"><strong>EcoVida</strong><small>Community</small></span></a><p>Educación ambiental práctica para construir hábitos más amables con nuestro entorno.</p></div><nav class="footer-column" aria-label="Explorar"><h2>Explorar</h2><ul class="footer-links"><li><a href="habitos-sostenibles.html">Hábitos sostenibles</a></li><li><a href="huertos-urbanos.html">Huertos urbanos</a></li><li><a href="habitos-sostenibles.html#reto-semanal">Reto de 7 días</a></li></ul></nav><nav class="footer-column" aria-label="Comunidad"><h2>Comunidad</h2><ul class="footer-links"><li><a href="sobre-nosotros.html">Sobre nosotros</a></li><li><a href="contacto.html">Contacto</a></li><li><a href="panel.html">Mi panel</a></li></ul></nav></div>
+      <div class="container footer-bottom"><p>© <span data-current-year>2026</span> EcoVida Community</p><p>Creado para inspirar acciones posibles.</p></div>
+    </footer>
+  </body>
+</html>
