@@ -6,10 +6,12 @@ const start = async () => {
   try {
     const database = await checkDatabase();
     const app = createApp();
-    const server = app.listen(config.port, "127.0.0.1", () => {
-      console.log(`EcoVida disponible en http://127.0.0.1:${config.port}`);
-      console.log(`MySQL conectado: ${database.databaseName} (${database.version})`);
-    });
+   const server = app.listen(config.port, "0.0.0.0", () => {
+    console.log(`EcoVida disponible en el puerto ${config.port}`);
+    console.log(
+        `MySQL conectado: ${database.databaseName} (${database.version})`
+    );
+});
 
     const shutdown = async (signal) => {
       console.log(`\n${signal}: cerrando EcoVida…`);
